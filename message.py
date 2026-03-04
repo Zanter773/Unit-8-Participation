@@ -1,15 +1,22 @@
-message_list = ["hey", "how are you doing?", "good","nice","ready to program?", "yep"]
-sent_messages = []
+def send_messages(unsent_messages, sent_messages):
+    while unsent_messages:
+        current_message = unsent_messages.pop(0)
+        print(f'Current Message: \n{current_message}\n')
+        sent_messages.append(current_message)
+    print(sent_messages)
+    
+
 def show_message(messages):
     for message in messages:
         print(message)
 
-def send_messages(messages):
-    for message in messages:
-        sent_messages.append(message)
-    print(sent_messages)
+message_list = ["hey", "how are you doing?", "good","nice","ready to program?", "yep"]
+sent_messages = []
+
+send_messages(message_list, sent_messages)
 
 show_message(message_list)
+show_message(sent_messages)
 
-print(message_list)
-send_messages(message_list)
+
+
