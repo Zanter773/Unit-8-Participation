@@ -3,10 +3,12 @@ def send_messages(unsent_messages, sent_messages):
         current_message = unsent_messages.pop(0)
         print(f'Current Message: \n{current_message}\n')
         sent_messages.append(current_message)
-    print(sent_messages)
     
 
 def show_message(messages):
+    if not messages:
+        print('No messages left')
+        return
     for message in messages:
         print(message)
 
